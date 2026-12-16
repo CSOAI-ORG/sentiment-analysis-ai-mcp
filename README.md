@@ -17,7 +17,7 @@ Analyse text sentiment, detect emotions, and compare tones. By MEOK AI Labs.
 
 ```bash
 # Install via pip
-pip install sentiment_analysis_ai_mcp
+pip install sentiment-analysis-ai-mcp
 
 # Or install via Smithery
 npx -y @smithery/cli@latest install sentiment-analysis-ai-mcp --client claude
@@ -101,13 +101,13 @@ Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client con
   "mcpServers": {
     "sentiment-analysis-ai-mcp": {
       "command": "uvx",
-      "args": ["sentiment-analysis-ai-mcp"]
+      "args": ["--from", "sentiment-analysis-ai-mcp", "sentiment_analysis_ai_mcp"]
     }
   }
 }
 ```
 
-Or: `pip install sentiment-analysis-ai-mcp` then run the `sentiment-analysis-ai-mcp` command (stdio transport).
+Or: `pip install sentiment-analysis-ai-mcp` then run the `sentiment_analysis_ai_mcp` command (stdio transport).
 
 ## Examples
 
